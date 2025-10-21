@@ -1,7 +1,5 @@
 # Sistema de Gerenciamento de Turmas e Atividades
 
-![Logotipo do Sistema](./docs/logoo.png)
-
 Este projeto é um sistema de gerenciamento para professores, permitindo o cadastro e a gestão de turmas e atividades.
 
 ## 1. Requisitos de Infraestrutura
